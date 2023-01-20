@@ -20,6 +20,10 @@ The kaiju are after one thing, “the grand treasure” of the Great Cats Villag
 There was some consideration on how the game should look, at first it was going to be a much larger scaled game but it was turned into a smaller game for a much more refined and generally fun game. There were grassy fields but then changed to the background from Melty Blood Actress Again Current Code and with the path being a section of the path in that background to match the theme of it being Neco-Arc related. 
 I identified many classes on paper before implementing them in code and on greenfoot.
 
+### Class Diagram
+![class diagram](https://user-images.githubusercontent.com/114222418/213681822-eb13e6ab-09f3-454b-a7f2-bd59dc044c3c.png)
+
+
 ### Game Development
 This game has spent a lot of time being developed. Equal amounts of time have been spent on creating suitable assets for the game such as “Builder-Neco” and the menu screens, to the game code taking equal amount of time also. 
 The code had some issues at first and these were using the arraylist to map out the pathing for the enemies to follow. This was fixed through using multiple guides but then fell down to trial and error since the guides were using a completely different array size and pathing layout.
