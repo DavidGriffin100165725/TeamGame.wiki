@@ -8,7 +8,7 @@ Brandon Farrell  22045444
 David Griffin 
 
 ### Github Repository: https://github.com/DavidGriffin100165725/TeamGame
-### Github Wiki: 
+### Github Wiki: https://github.com/DavidGriffin100165725/TeamGame/wiki
 
 
 
