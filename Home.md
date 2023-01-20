@@ -39,6 +39,11 @@ Neco-Arc is from a species called “Neco” and it’s gender is “...What…�
 Their outfit is similar to Bob the Builder, this is due to the builder aspect the character is going for to make it a story that doesn’t really matter too much overall.
 They also shoot really powerful nails that will defeat any kaiju in its radius. 
 
+![Enemy](https://user-images.githubusercontent.com/114222418/213682953-f7ca7e7c-590a-46d0-ad9c-670abc63bc91.png)
+The Kaiju are monsters from the Godzilla franchise that are stated to be giant powerful monsters that have levelled towns and cities with nuclear like strength. The most popular one is Godzilla but in this game, they are evil raiders that want to steal all of the Neco-Arcs money and villages grand treasure. They will stop at nothing to get it.
+
+
+
 
 ### Game Screenshots
 ![Start screen](https://user-images.githubusercontent.com/114222418/213681296-9be95ef4-2993-4c64-a7c6-3c90f6d7c5dc.PNG)
