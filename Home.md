@@ -14,7 +14,7 @@ David Griffin
 ### Github Wiki: https://github.com/DavidGriffin100165725/TeamGame/wiki
 
 
-
+## The Game
 ### Introduction
 The game centres around Neco-Arc, a small cat creature from the Melty Blood/Tsukihime series. They are rebuilding the Great Cats Village one day when they are suddenly attacked by Kaiju (monsters like Godzilla) and must use their worker tools such as nail guns to fend off the monster threat.
 The kaiju are after one thing, “the grand treasure” of the Great Cats Village. In reality it is just a pebble their small brains think is a multi-dimensional teleportation device but the kaiju do not know that.
