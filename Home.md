@@ -33,6 +33,13 @@ This game has spent a lot of time being developed. Equal amounts of time have be
 The code had some issues at first and these were using the arraylist to map out the pathing for the enemies to follow. This was fixed through using multiple guides but then fell down to trial and error since the guides were using a completely different array size and pathing layout.
 There was also the  implementation of pressing keys to either disable or simply close the game upon completion. This was a simple fix since greenfoot is simple and easy to follow when it comes to setting up this system. A guide was also used to make sure it fully worked and had no issues going forward.
 
+### Characters:
+![Builder Neco](https://user-images.githubusercontent.com/114222418/213682750-ff677e93-5c52-4ca7-90a9-48d771193e30.png)
+Neco-Arc is from a species called “Neco” and it’s gender is “...What…”. However in this game they are merely a construction worker called “Builder-Neco”. 
+Their outfit is similar to Bob the Builder, this is due to the builder aspect the character is going for to make it a story that doesn’t really matter too much overall.
+They also shoot really powerful nails that will defeat any kaiju in its radius. 
+
+
 ### Game Screenshots
 ![Start screen](https://user-images.githubusercontent.com/114222418/213681296-9be95ef4-2993-4c64-a7c6-3c90f6d7c5dc.PNG)
 The main menu
