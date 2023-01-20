@@ -26,14 +26,21 @@ The code had some issues at first and these were using the arraylist to map out 
 There was also the  implementation of pressing keys to either disable or simply close the game upon completion. This was a simple fix since greenfoot is simple and easy to follow when it comes to setting up this system. A guide was also used to make sure it fully worked and had no issues going forward.
 
 ### Game Screenshots
-https://github.com/DavidGriffin100165725/TeamGame/blob/main/Team%20Game/images/Screenshots/Start%20screen.PNG
+![Start screen](https://user-images.githubusercontent.com/114222418/213681296-9be95ef4-2993-4c64-a7c6-3c90f6d7c5dc.PNG)
 The main menu
 
-https://github.com/DavidGriffin100165725/TeamGame/blob/main/Team%20Game/images/Screenshots/Gameplay%201.PNG
+![Gameplay 1](https://user-images.githubusercontent.com/114222418/213681410-4e14995f-f853-4d5d-bc55-abd1d6451ae8.PNG)
 Gameplay 1
 
-https://github.com/DavidGriffin100165725/TeamGame/blob/main/Team%20Game/images/Screenshots/Gameplay%202.PNG
+![Gameplay 2](https://user-images.githubusercontent.com/114222418/213681461-9a189be7-84d3-4224-85ec-11c41350b0b1.PNG)
 Gameplay 2
+
+![Gameover](https://user-images.githubusercontent.com/114222418/213681482-1037008a-4878-482c-b6f3-e5a63b9f1d5b.PNG)
+Game over
+
+![Thanks](https://user-images.githubusercontent.com/114222418/213681520-89b3582a-c6cc-4ec1-860f-07e7d2979a16.PNG)
+Thank you
+
 
 
 
