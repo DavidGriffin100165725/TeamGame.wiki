@@ -12,6 +12,7 @@ David Griffin
 ## Links:
 ### Github Repository: https://github.com/DavidGriffin100165725/TeamGame
 ### Github Wiki: https://github.com/DavidGriffin100165725/TeamGame/wiki
+### PDF: https://github.com/DavidGriffin100165725/TeamGame/tree/main/Team%20Game/PDF
 
 
 ## The Game
