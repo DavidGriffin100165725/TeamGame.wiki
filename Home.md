@@ -15,6 +15,7 @@ David Griffin
 ### PDF: https://github.com/DavidGriffin100165725/TeamGame/tree/main/Team%20Game/PDF
 
 
+
 ## The Game
 ### Introduction
 The game centres around Neco-Arc, a small cat creature from the Melty Blood/Tsukihime series. They are rebuilding the Great Cats Village one day when they are suddenly attacked by Kaiju (monsters like Godzilla) and must use their worker tools such as nail guns to fend off the monster threat.
@@ -32,6 +33,7 @@ I identified many classes on paper before implementing them in code and on green
 This game has spent a lot of time being developed. Equal amounts of time have been spent on creating suitable assets for the game such as “Builder-Neco” and the menu screens, to the game code taking equal amount of time also. 
 The code had some issues at first and these were using the arraylist to map out the pathing for the enemies to follow. This was fixed through using multiple guides but then fell down to trial and error since the guides were using a completely different array size and pathing layout.
 There was also the  implementation of pressing keys to either disable or simply close the game upon completion. This was a simple fix since greenfoot is simple and easy to follow when it comes to setting up this system. A guide was also used to make sure it fully worked and had no issues going forward.
+The games menu screens were a final addition as a lot of the work had gone into making the game functional, these are a simple code switch using a button press to go between them all when prompted to.
 
 ### Characters:
 ![Builder Neco](https://user-images.githubusercontent.com/114222418/213682750-ff677e93-5c52-4ca7-90a9-48d771193e30.png)
