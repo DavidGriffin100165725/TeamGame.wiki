@@ -25,5 +25,15 @@ This game has spent a lot of time being developed. Equal amounts of time have be
 The code had some issues at first and these were using the arraylist to map out the pathing for the enemies to follow. This was fixed through using multiple guides but then fell down to trial and error since the guides were using a completely different array size and pathing layout.
 There was also the  implementation of pressing keys to either disable or simply close the game upon completion. This was a simple fix since greenfoot is simple and easy to follow when it comes to setting up this system. A guide was also used to make sure it fully worked and had no issues going forward.
 
+### Game Screenshots
+https://github.com/DavidGriffin100165725/TeamGame/blob/main/Team%20Game/images/Screenshots/Start%20screen.PNG
+The main menu
+
+https://github.com/DavidGriffin100165725/TeamGame/blob/main/Team%20Game/images/Screenshots/Gameplay%201.PNG
+Gameplay 1
+
+https://github.com/DavidGriffin100165725/TeamGame/blob/main/Team%20Game/images/Screenshots/Gameplay%202.PNG
+Gameplay 2
+
 
 
